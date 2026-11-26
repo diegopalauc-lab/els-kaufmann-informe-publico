@@ -1,0 +1,38 @@
+:root {font-family:system-ui,sans-serif;color:#132b38;background:#edf2f4;line-height:1.5}
+* {box-sizing:border-box}
+body {margin:0}
+[hidden] {display:none!important}
+header {background:#142b3b;color:#fff;padding:26px 0 20px;border-bottom:4px solid #69aebc}
+header h1,header p {margin:0}
+header p {color:#cae4ea}
+.wrap {width:min(1220px,94%);margin:auto}
+.toolbar,.paging {display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0}
+button {font:inherit;cursor:pointer;color:#113043;background:#fff;border:1px solid #809aa9;border-radius:8px;padding:7px 12px}
+button:disabled {opacity:.5;cursor:default}
+.cards,.filters {display:grid;gap:12px}
+.cards {grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards article,.filters,.table-wrap,#vehicle-progress {background:white;border:1px solid #c4d0d5;border-radius:10px;padding:14px}
+.cards h2,.cards p {margin:0 0 5px}
+progress {width:100%;accent-color:#08717b}
+.filters {grid-template-columns:repeat(auto-fit,minmax(165px,1fr))}
+label {display:grid;gap:5px;font-weight:650}
+input,select {font:inherit;width:100%;border:1px solid #809aa9;border-radius:6px;padding:7px;background:white;color:inherit}
+.table-wrap {overflow-x:auto;padding:0}
+table {border-collapse:collapse;width:100%;min-width:750px}
+th,td {text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid #dce5e8}
+th {background:#f4f8f9}
+td p {margin:3px 0}
+.link {text-align:left;color:#075562;text-decoration:underline;border:0;padding:0;font-weight:650}
+.detail {color:#425f6d;font-size:.9rem}
+.done {color:#07564e;font-weight:700}
+.pending {color:#684721;font-weight:700}
+dialog {width:min(780px,92%);border:1px solid #a8bcc5;border-radius:12px;padding:20px;color:inherit}
+dialog::backdrop {background:#102632aa}
+dialog #close-detail {float:right}
+#history {list-style:none;padding:0}
+#history li {border-top:1px solid #dce5e8;padding:10px 0}
+#history li p {white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0}
+#history li.status-event {border-left:4px solid #36939b;padding-left:10px}
+#history img {display:block;max-width:min(310px,100%);height:auto}
+:focus-visible {outline:3px solid #217e91;outline-offset:2px}
+@media(max-width:580px){.cards{grid-template-columns:1fr}}

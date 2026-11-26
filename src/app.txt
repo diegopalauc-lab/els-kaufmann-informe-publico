@@ -1,0 +1,179 @@
+"use strict";
+const byId = id => document.getElementById(id);
+const filters = ["project", "vin", "view", "state", "search"];
+const pageSize = 30;
+const number = new Intl.NumberFormat("es-CL");
+const percent = new Intl.NumberFormat("es-CL", {style: "percent", maximumFractionDigits: 2});
+const date = new Intl.DateTimeFormat("es-CL", {dateStyle: "short", timeStyle: "short", timeZone: "America/Santiago"});
+let data = {};
+let reviews = [];
+let page = 0;
+let detailRequest;
+
+function tag(name, text, className) {
+  const el = document.createElement(name);
+  if (text !== undefined) el.textContent = text;
+  if (className) el.className = className;
+  return el;
+}
+const normalize = value => value.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "");
+const formatDate = value => value ? date.format(new Date(value)) : "";
+const formatProgress = (solved, total) => `${percent.format(solved / total)} · ${number.format(solved)} de ${number.format(total)} resueltos`;
+
+async function get(path, signal) {
+  const response = await fetch(path, {signal});
+  const value = await response.json();
+  if (!response.ok) throw new Error(value.error);
+  return value;
+}
+
+function renderSummary() {
+  byId("summary").replaceChildren(...Object.entries(data).map(([key, project]) => {
+    const card = tag("article");
+    card.append(tag("h2", project.name));
+    if (project.error) {
+      card.append(tag("p", project.error));
+      return card;
+    }
+    const rows = reviews.filter(r => r.project === key);
+    const solved = rows.filter(r => r.solved).length;
+    const bar = tag("progress");
+    bar.setAttribute("aria-label", `Avance de ${project.name}`);
+    bar.max = rows.length;
+    bar.value = solved;
+    card.append(tag("p", formatProgress(solved, rows.length)), bar,
+      tag("p", `${number.format(rows.length - solved)} pendientes · ${project.vehicles.length} VIN`, "detail"));
+    return card;
+  }));
+}
+
+function setVehicles() {
+  const selected = byId("vin").value;
+  const project = byId("project").value;
+  const list = Object.entries(data).filter(([id,p]) => !p.error && (!project || id === project));
+  const options = list.flatMap(([id,p]) => p.vehicles.map(vin => {
+    const solved = p.items.reduce((sum,item) => sum + Number(Boolean(p.states[`${vin}:${item.id}`]?.solved)), 0);
+    return new Option(`${vin} · ${percent.format(solved / p.items.length)}`, `${id}:${vin}`);
+  }));
+  byId("vin").replaceChildren(new Option("Todos los VIN", ""), ...options);
+  if (options.some(x => x.value === selected)) byId("vin").value = selected;
+}
+
+function renderRows() {
+  const project = byId("project").value;
+  const vin = byId("vin").value;
+  const view = byId("view").value;
+  const state = byId("state").value;
+  const query = normalize(byId("search").value.trim());
+  const active = reviews.filter(r => !vin || `${r.project}:${r.vin}` === vin);
+  const progress = byId("vehicle-progress");
+  progress.hidden = !vin;
+  if (vin && active.length) progress.textContent = `${active[0].vin} · ${formatProgress(active.filter(r => r.solved).length, active.length)}`;
+  const list = active.filter(r => (!project || r.project === project)
+    && (!state || r.solved === Number(state))
+    && (view !== "comments" || r.comments > 0)
+    && (view !== "reopened" || r.reopen_count > 0)
+    && (view !== "photos" || r.photos > 0)
+    && (view !== "no-photo" || (r.solved && !r.photos))
+    && (!query || normalize([r.id,r.description,r.category,r.owner,r.comment].filter(Boolean).join(" ")).includes(query)));
+  const field = view === "comments" ? "comment_time" : view === "reopened" ? "reopen_time" : "updated";
+  list.sort((a,b) => (b[field] || "").localeCompare(a[field] || ""));
+  const totalPages = Math.max(1, Math.ceil(list.length / pageSize));
+  page = Math.min(Math.max(0, page), totalPages - 1);
+  byId("results").textContent = `${number.format(list.length)} revisiones`;
+  byId("page-number").textContent = `${page + 1} de ${totalPages}`;
+  byId("previous").disabled = page === 0;
+  byId("next").disabled = page + 1 >= totalPages;
+  byId("rows").replaceChildren(...list.slice(page * pageSize, (page + 1) * pageSize).map(r => {
+    const row = tag("tr");
+    const identity = tag("td");
+    identity.append(tag("strong",data[r.project].name),tag("p",r.vin,"detail"));
+    const item = tag("td");
+    const button = tag("button",`${r.id} · ${r.description}`,"link");
+    button.type = "button";
+    button.addEventListener("click",() => openDetail(r));
+    item.append(button,tag("p",r.category,"detail"));
+    const status = tag("td");
+    status.append(tag("p",r.solved ? "Solucionado" : "Pendiente",r.solved ? "done" : "pending"),tag("p",r.owner || "Sin asignar","detail"));
+    const events = tag("td");
+    events.append(tag("p",`${r.comments} comentarios · ${r.photos} fotos · ${r.reopen_count} reaperturas`,"detail"));
+    if (view === "reopened" && r.reopen_time) {
+      events.append(tag("p",`Reabierto por ${r.reopen_author} · ${formatDate(r.reopen_time)}`));
+    } else if (r.comment) {
+      events.append(tag("p",r.comment),tag("p",`${r.comment_author} · ${formatDate(r.comment_time)}`,"detail"));
+    } else if (r.updated) {
+      events.append(tag("p",formatDate(r.updated),"detail"));
+    }
+    row.append(identity,item,status,events);
+    return row;
+  }));
+}
+
+async function openDetail(review) {
+  detailRequest?.abort();
+  const controller = new AbortController();
+  detailRequest = controller;
+  const params = new URLSearchParams({vin:review.vin,item:review.id});
+  const dialog = byId("detail");
+  byId("detail-title").textContent = `Punto ${review.id}`;
+  byId("detail-meta").textContent = `${data[review.project].name} · ${review.vin} · ${review.description}`;
+  byId("history").replaceChildren(tag("li","Consultando historial…"));
+  if (!dialog.open) dialog.showModal();
+  try {
+    const entries = await get(`/api/${review.project}/historial?${params}`, controller.signal);
+    byId("history").replaceChildren(...(entries.length ? entries.map(entry => {
+      const li = tag("li",undefined,entry.statusEvent ? "status-event" : "");
+      li.append(tag("p",`${entry.author} · ${formatDate(entry.time)}`,"detail"));
+      if (entry.kind === "photo") {
+        const url = `/api/${review.project}/foto?${params}&id=${entry.id}`;
+        const link = tag("a");
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener";
+        const img = tag("img");
+        img.src = url;
+        img.alt = "Foto de avance";
+        img.loading = "lazy";
+        link.append(img);
+        li.append(link);
+      } else {
+        li.append(tag("p",entry.body));
+      }
+      return li;
+    }) : [tag("li","Todavía no hay actividad para este punto.")]));
+  } catch(error) {
+    if (error.name !== "AbortError") byId("history").replaceChildren(tag("li",error.message));
+  }
+}
+
+async function load() {
+  byId("refresh").disabled = true;
+  byId("status").textContent = "Consultando ambos tableros…";
+  try {
+    data = await get("/api/informe");
+    reviews = Object.entries(data).flatMap(([project,p]) => p.error ? [] : p.vehicles.flatMap(vin => p.items.map(item => {
+      const key = `${vin}:${item.id}`;
+      return {project,vin,...item,solved:0,owner:"",comments:0,photos:0,reopen_count:0,...p.states[key],...p.activity[key]};
+    })));
+    renderSummary();
+    setVehicles();
+    renderRows();
+    byId("reports").hidden = false;
+    byId("status").textContent = `Consultado a las ${formatDate(new Date())} · hora de Chile`;
+  } catch(error) {
+    byId("status").textContent = error.message;
+  } finally {
+    byId("refresh").disabled = false;
+  }
+}
+for (const id of filters) byId(id).addEventListener("input", () => {
+  if (id === "project") setVehicles();
+  page = 0;
+  renderRows();
+});
+byId("close-detail").addEventListener("click", () => byId("detail").close());
+byId("detail").addEventListener("close", () => detailRequest?.abort());
+byId("previous").addEventListener("click", () => { page--; renderRows(); });
+byId("next").addEventListener("click", () => { page++; renderRows(); });
+byId("refresh").addEventListener("click",load);
+load();

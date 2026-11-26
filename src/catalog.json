@@ -1,0 +1,771 @@
+{
+  "zetros": {
+    "name": "Zetros",
+    "vehicles": [
+      "W1T959008SV283576",
+      "W1T959008SV283596",
+      "W1T959008SV283624",
+      "W1T959008SV283632",
+      "W1T959008SV283642",
+      "W1T959008SV283659",
+      "W1T959008SV283662",
+      "W1T959008SV283667",
+      "W1T959008SV283671",
+      "W1T959008SV283762",
+      "W1T959008SV283777",
+      "W1T959008SV283790",
+      "W1T959008SV283801",
+      "W1T959008SV283811",
+      "W1T959008TV283972",
+      "W1T959008TV284002",
+      "W1T959008TV284003",
+      "W1T959008TV284012",
+      "W1T959008TV284015",
+      "W1T959008TV284027",
+      "W1T959008TV284029",
+      "W1T959008TV284038",
+      "W1T959008TV284039",
+      "W1T959008TV284051",
+      "W1T959008TV284054",
+      "W1T959008TV284065",
+      "W1T959008TV284066",
+      "W1T959008TV284138",
+      "W1T959008TV284150",
+      "W1T959008TV284152",
+      "W1T959008TV284160",
+      "W1T959008TV284169",
+      "W1T959008TV284229"
+    ],
+    "items": [
+      {
+        "id": "1.1",
+        "description": "Comprobar funcionamiento aire acondicionado y calefacción en segunda cabina y las 3 posiciones del regulador de velocidad",
+        "category": "1. Climatización"
+      },
+      {
+        "id": "1.2",
+        "description": "Comprobar las derivaciones en T de la zona motor, fijación, protección contra roces, montaje de tapones y espacio para acoples de carga de gas",
+        "category": "1. Climatización"
+      },
+      {
+        "id": "1.3",
+        "description": "Comprobar el crimpado de las masas y que se encuentren en el mismo lugar en todos los vehículos",
+        "category": "1. Climatización"
+      },
+      {
+        "id": "1.4",
+        "description": "Comprobar protección de cables eléctricos y fijaciones",
+        "category": "1. Climatización"
+      },
+      {
+        "id": "1.5",
+        "description": "Comprobar tubos de calefacción que no tengan estrangulamiento y que no rocen con el cambio ni con la dirección",
+        "category": "1. Climatización"
+      },
+      {
+        "id": "1.6",
+        "description": "Comprobar apriete enfriadores inferiores",
+        "category": "1. Climatización"
+      },
+      {
+        "id": "1.7",
+        "description": "Comprobar ángulos de codos enfriadores inferiores",
+        "category": "1. Climatización"
+      },
+      {
+        "id": "1.8",
+        "description": "Sistema de A/C no discrimina temperatura interior de cabina, al desconectar el compresor la segunda cabina toma temperatura quedando sin climatización. aplicar liquido detector de fugas a todas las unidades ZETROS para evaluar fugas con equipo UV. al revisar algunos equipos existían fugas por enfriador bajo la cabina adicional.",
+        "category": "1. Climatización"
+      },
+      {
+        "id": "1.9",
+        "description": "Determinar Temp mínima (A/C) y máxima (calefacción) de funcionamiento sistema segunda cabina",
+        "category": "1. Climatización"
+      },
+      {
+        "id": "2.1",
+        "description": "Comprobar existencia de tapón en el conector de cierre de la caja de control",
+        "category": "2. Cabestrantes"
+      },
+      {
+        "id": "2.2",
+        "description": "Proteger con corrugado el contacto de los cables de la caja de control con los tornillos de la zona motor existentes",
+        "category": "2. Cabestrantes"
+      },
+      {
+        "id": "2.3",
+        "description": "Engrasar en los puntos de engrase de los rodillos frontales y en los ejes de las 3 poleas, comprobar que las poleas se mueven y no están gripadas por apriete en exceso",
+        "category": "2. Cabestrantes"
+      },
+      {
+        "id": "2.4",
+        "description": "Comprobar que el cable del cabestrante no roza con ningún soporte (OJO! con los peldaños de acceso a cabina y con el tope de la suspensión delantera), dejar 10mm al menos",
+        "category": "2. Cabestrantes"
+      },
+      {
+        "id": "2.5",
+        "description": "Poleas, comprobar que los engrasadores se encuentran orientados en la misma posición",
+        "category": "2. Cabestrantes"
+      },
+      {
+        "id": "2.6",
+        "description": "Los ejes tienen que estar pintados en gris",
+        "category": "2. Cabestrantes"
+      },
+      {
+        "id": "2.7",
+        "description": "La tornillería de fijación de los soportes tiene que ser la misma en todos los vehículos, igual cantidad de tornillos",
+        "category": "2. Cabestrantes"
+      },
+      {
+        "id": "2.8",
+        "description": "Comprobar que la tornillería de fijación de los soportes apoya por completo y no colisiona con las soldaduras",
+        "category": "2. Cabestrantes"
+      },
+      {
+        "id": "2.9",
+        "description": "Comprobar que se lee correctamente el número de bastidor en el soporte modificado y que el corte del mismo se ha pintado. 3.\tEntiendo que ya están todos ok. Falta revisar que 6 últimos dígitos que no eran visibles, lo sean luego de haber aplicado pintura, o bien comprimido el relieve de los dígitos por el soporte. En algunos se solucionó con lija al agua, pero OJO sin remover toda la pintura",
+        "category": "2. Cabestrantes"
+      },
+      {
+        "id": "2.10",
+        "description": "Comprobar que hay holgura en el soporte de polea que está próximo al depósito de combustible",
+        "category": "2. Cabestrantes"
+      },
+      {
+        "id": "2.11",
+        "description": "Comprobar funcionamiento del winche, ausencia de ruidos",
+        "category": "2. Cabestrantes"
+      },
+      {
+        "id": "2.12",
+        "description": "Pintar en rojo los 4m del cable que se quedan enrollados en el tambor",
+        "category": "2. Cabestrantes"
+      },
+      {
+        "id": "2.13",
+        "description": "Apretar el soporte de la palanca hidráulica del winch y echar en dotación una llave allen de 3 para su montaje a elección por el usuario final.",
+        "category": "2. Cabestrantes"
+      },
+      {
+        "id": "2.14",
+        "description": "Manguera hidráulica del winche topa y se apoya en la transfer.",
+        "category": "2. Cabestrantes"
+      },
+      {
+        "id": "3.1",
+        "description": "Comprobar funcionamiento en cabina, segunda cabina y caja de carga, volumen similar en todos los vehículos",
+        "category": "3. Intercomunicadores"
+      },
+      {
+        "id": "3.2",
+        "description": "Montar pasacables, pasamuros en paso del tubo corrugado a segunda cabina (se uso poliuretano)",
+        "category": "3. Intercomunicadores"
+      },
+      {
+        "id": "3.3",
+        "description": "Revisar conexiones eléctricas",
+        "category": "3. Intercomunicadores"
+      },
+      {
+        "id": "4.1",
+        "description": "Comprobar montaje de tornillería original MB en puentes del chasis y en soporte de acoplamiento trasero",
+        "category": "4. Tornillería original y fijaciones originales MB"
+      },
+      {
+        "id": "4.2",
+        "description": "Pernos faltantes o sueltos en travesaños y bastidor donde se retiró una placa y no se repusieron.",
+        "category": "4. Tornillería original y fijaciones originales MB"
+      },
+      {
+        "id": "4.3",
+        "description": "Comprobar que las fijaciones originales se han vuelto a montar (OJO!! con las bridas en latiguillos de frenos)",
+        "category": "4. Tornillería original y fijaciones originales MB"
+      },
+      {
+        "id": "5.1",
+        "description": "Comprobar que las arandelas de los pomos de fijación no colisionan con el marco de las rejas, dejarlas en posición abatida para comprobar fácilmente.",
+        "category": "5. Rejas de protección"
+      },
+      {
+        "id": "5.2",
+        "description": "Comprobar apoyo de la reja del parabrisas sobre el capó. Tope de la imagen no siempre queda apoyado en posición abierta",
+        "category": "5. Rejas de protección"
+      },
+      {
+        "id": "5.3",
+        "description": "Comprobar el cierre de la reja del parabrisas, funcionamiento de los cierres",
+        "category": "5. Rejas de protección"
+      },
+      {
+        "id": "6.1",
+        "description": "Fijar sin estrangular y proteger los latiguillos neumáticos en las zonas que estén en contacto con soportes metálicos",
+        "category": "6. Instalación neumática"
+      },
+      {
+        "id": "6.2",
+        "description": "La instalación neumática tiene que seguir el mismo trazado en todos los vehículos",
+        "category": "6. Instalación neumática"
+      },
+      {
+        "id": "7.1",
+        "description": "Comprobar asiento de filtro de aceite y aireador en depósito de aceite, revisar los aireadores ya que alguno se encontraba roto",
+        "category": "7. Instalación hidráulica"
+      },
+      {
+        "id": "7.2",
+        "description": "Limpiar restos de aceite alrededor de los filtros y comprobar ausencia de filtraciones",
+        "category": "7. Instalación hidráulica"
+      },
+      {
+        "id": "7.3",
+        "description": "Asegurar apriete de la manguera de retorno y funcionamiento de la llave de paso (comprobar que la apertura es total y no colisiona con ningún elemento)",
+        "category": "7. Instalación hidráulica"
+      },
+      {
+        "id": "7.4",
+        "description": "Proteger los latiguillos hidráulicos en las zonas que estén en contacto con soportes metálicos",
+        "category": "7. Instalación hidráulica"
+      },
+      {
+        "id": "7.5",
+        "description": "La instalación hidráulica tiene que seguir el mismo trazado en todos los vehículos",
+        "category": "7. Instalación hidráulica"
+      },
+      {
+        "id": "7.6",
+        "description": "Mejorar fijaciones en estos puntos y en todos los que tengan contacto con metal",
+        "category": "7. Instalación hidráulica"
+      },
+      {
+        "id": "7.7",
+        "description": "Revisar niveles de aceite hidráulico",
+        "category": "7. Instalación hidráulica"
+      },
+      {
+        "id": "7.8",
+        "description": "Comprobar apriete y ausencia de fugas en tornillos de montaje bomba en PTO",
+        "category": "7. Instalación hidráulica"
+      },
+      {
+        "id": "7.9",
+        "description": "Mejorar fijaciones de cañerías en general",
+        "category": "7. Instalación hidráulica"
+      },
+      {
+        "id": "8.1",
+        "description": "Comprobar existencia de los 4 tornillos de fijación, que los tubos están separado para permitir desmontaje pero también fijos para evitar roces y montaje en soporte original inferior",
+        "category": "8. Filtro de combustible"
+      },
+      {
+        "id": "9.1",
+        "description": "Comprobar sellado de paneles interiores incluidos los tornillos y existencia de taladros en parte inferior de las puertas en segunda cabina. Realizar pruebas de agua.",
+        "category": "9. Entradas de agua"
+      },
+      {
+        "id": "9.2",
+        "description": "Comprobar sellado de gomas ventanas. Realizar pruebas de agua.",
+        "category": "9. Entradas de agua"
+      },
+      {
+        "id": "10.1",
+        "description": "Comprobar que la posición de los cinturones y los anclajes es la misma y es funcional",
+        "category": "10. Interior segunda cabina"
+      },
+      {
+        "id": "10.2",
+        "description": "Mejor fijación de cables a la vista",
+        "category": "10. Interior segunda cabina"
+      },
+      {
+        "id": "10.3",
+        "description": "Comprobar remates en marcos de ventanas",
+        "category": "10. Interior segunda cabina"
+      },
+      {
+        "id": "10.4",
+        "description": "Comprobar señalización de advertencia roja en asideros de acceso",
+        "category": "10. Interior segunda cabina"
+      },
+      {
+        "id": "11.1",
+        "description": "Instalar soportes del paso de cables en la parte baja de chasis, estos fueron retirados.",
+        "category": "11. Exterior segunda cabina + carrocería"
+      },
+      {
+        "id": "11.2",
+        "description": "Pernos sueltos de los soportes de la cabina trasera, al revitalizar inspección visual se encuentran arandelas sin torque o apriete entre el bastidor y la estructura de la cabina adicional.",
+        "category": "11. Exterior segunda cabina + carrocería"
+      },
+      {
+        "id": "11.3",
+        "description": "Revisar en su totalidad pernos del bastidor y la estructura, visualmente en la revisión se observan pernos sin torque",
+        "category": "11. Exterior segunda cabina + carrocería"
+      },
+      {
+        "id": "12.1",
+        "description": "Comprobar que las fijaciones twist-locks apoyan correctamente",
+        "category": "12. ROPS"
+      },
+      {
+        "id": "12.2",
+        "description": "Comprobar montaje de los cinturones que no esté al revés",
+        "category": "12. ROPS"
+      },
+      {
+        "id": "13.1",
+        "description": "Comprobar montaje refuerzo chuzo en ambos extremos y pasadores de fijación",
+        "category": "13. Soporte chuzo"
+      },
+      {
+        "id": "14.1",
+        "description": "Asegurar que se encuentra todo el material de dotación ya que se han sacado y usado diferentes ítems. Especial atentación a llave de apertura de capó, se produjeron intercambios y no estaba disponible en todos los vehículos",
+        "category": "14. Material de dotación"
+      },
+      {
+        "id": "14.2",
+        "description": "Las argollas originales tienen que tener montada las tuercas de cabeza rebajada",
+        "category": "14. Material de dotación"
+      },
+      {
+        "id": "14.3",
+        "description": "Añadir la argolla azul del cabestrante",
+        "category": "14. Material de dotación"
+      },
+      {
+        "id": "15.1",
+        "description": "Revisar que las gomas de las faldillas no se encuentran cuarteadas o deformadas por exceso de apriete",
+        "category": "15. Faldillas"
+      },
+      {
+        "id": "16.1",
+        "description": "Comprobar que los cables de fijación de los pasadores son del mismo modelo en todos los vehículos",
+        "category": "16. Paragolpes trasero"
+      },
+      {
+        "id": "17.1",
+        "description": "Comprobar asiento completo de las fijaciones de los peldaños",
+        "category": "17. Peldaños traseros"
+      },
+      {
+        "id": "18.1",
+        "description": "Comprobar que todos los tacos de los laterales y de las traseras apoyan al abatirse, en caso necesario calzar o sustituir por taco de longitud adecuada",
+        "category": "18. Soportes tacos laterales y traseras"
+      },
+      {
+        "id": "18.2",
+        "description": "Comprobar colisiones en la tornillería de montaje de los soportes",
+        "category": "18. Soportes tacos laterales y traseras"
+      },
+      {
+        "id": "19.1",
+        "description": "Sustituir los remaches por tornillos y tuercas autoblocantes",
+        "category": "19. Cierres cajones de herramientas"
+      },
+      {
+        "id": "20.1",
+        "description": "Revisar que no existan latiguillos plásticos estrangulando cañerías de frenos",
+        "category": "20. Frenos"
+      },
+      {
+        "id": "21.1",
+        "description": "Revisar diversos detalles con pintura faltante",
+        "category": "21. Pintura en general"
+      },
+      {
+        "id": "22.1",
+        "description": "Bornes de batería sin apriete correcto.",
+        "category": "22. Baterías"
+      },
+      {
+        "id": "23.1",
+        "description": "Completar requerimiento según anexo",
+        "category": "23. Cadenas"
+      },
+      {
+        "id": "24.1",
+        "description": "Aun cuando esto estaba en los requerimientos, por error mío o mas bien de MB, no se considero. Favor Adolfo revisar opción de adaptador que permita la conexión entre cualquiera de los actualmente equipados en el camión a uno hembra de 7 pines. Si corresponde, favor me envías las cotización. Esto aplica a los 205 camiones.",
+        "category": "24. Conector 7 pines hembra"
+      }
+    ]
+  },
+  "arocs": {
+    "name": "Arocs",
+    "vehicles": [
+      "W1T96400910855280",
+      "W1T96400210855279",
+      "W1T96400510857558",
+      "W1T96400710857819",
+      "W1T96400810858090",
+      "W1T96400110858089",
+      "W1T96400710856668",
+      "W1T96400510857818",
+      "W1T96400510856667",
+      "W1T96400X10855675",
+      "W1T96400X10856048",
+      "W1T96400110856357",
+      "W1T96400810856047",
+      "W1T96400610856970",
+      "W1T96400X10856969",
+      "W1T96400710857240",
+      "W1T96400X10861430",
+      "W1T96400610858993",
+      "W1T96400710859280",
+      "W1T96400410858992",
+      "W1T96400010859279",
+      "W1T96400110859565",
+      "W1T96400X10859564",
+      "W1T96400X10859922",
+      "W1T96400510860296",
+      "W1T96400510860797",
+      "W1T96400010862084",
+      "W1T96400810858381",
+      "W1T96400610858380",
+      "W1T96400310861737",
+      "W1T96400610862333",
+      "W1T96400610864681",
+      "W1T96400010864997",
+      "W1T96400610865295",
+      "W1T96400410865294",
+      "W1T96400X10864392",
+      "W1T96400610865569",
+      "W1T96400510865904",
+      "W1T96400310865903",
+      "W1T96400410866185",
+      "W1T96400110864393",
+      "W1T96400210866184",
+      "W1T96400X10865901",
+      "W1T96400910862083",
+      "W1T96400310871393",
+      "W1T96400410871094",
+      "W1T96400010871092",
+      "W1T96400610878564",
+      "W1T96400110875099",
+      "W1T96400510876109",
+      "W1T96400510876403",
+      "W1T96400410875453"
+    ],
+    "items": [
+      {
+        "id": "1.1",
+        "description": "Comprobar existencia de tapón en el conector de cierre de la caja de control",
+        "category": "1. Cabestrantes"
+      },
+      {
+        "id": "1.2",
+        "description": "Fijar el tubo corrugado que protege el cable eléctrico y que pase por el mismo sitio en todos los vehículos, tanto el del centro como el del lateral derecho que sale por el distribuidor.",
+        "category": "1. Cabestrantes"
+      },
+      {
+        "id": "1.3",
+        "description": "Engrasar en los puntos de engrase de los rodillos frontales y en cabestrante",
+        "category": "1. Cabestrantes"
+      },
+      {
+        "id": "1.4",
+        "description": "Manguera del winche a la PTO con fuga por falta de apriete.",
+        "category": "1. Cabestrantes"
+      },
+      {
+        "id": "1.5",
+        "description": "Comprobar funcionamiento del winche, ausencia de ruidos",
+        "category": "1. Cabestrantes"
+      },
+      {
+        "id": "1.6",
+        "description": "Pintar en rojo los 4m del cable que se quedan enrollados en el tambor",
+        "category": "1. Cabestrantes"
+      },
+      {
+        "id": "1.7",
+        "description": "Apretar el soporte de la palanca hidráulica del winch y echar en dotación una llave allen de 3 para su montaje a elección por el usuario final.",
+        "category": "1. Cabestrantes"
+      },
+      {
+        "id": "1.8",
+        "description": "Comprobar funcionalidad de pieza metálica seguro bulón frontal",
+        "category": "1. Cabestrantes"
+      },
+      {
+        "id": "2.1",
+        "description": "Comprobar funcionamiento en cabina y caja de carga, volumen similar en todos los vehículos",
+        "category": "2. Intercomunicadores"
+      },
+      {
+        "id": "2.2",
+        "description": "Fijar el cableado en la parte inferior de la plataforma que evite aplastamiento en caso de torsión extrema",
+        "category": "2. Intercomunicadores"
+      },
+      {
+        "id": "2.3",
+        "description": "Revisar conexiones eléctricas",
+        "category": "2. Intercomunicadores"
+      },
+      {
+        "id": "3.1",
+        "description": "Comprobar montaje de tornillería original MB en puentes del chasis y en soporte de acoplamiento trasero",
+        "category": "3. Tornillería original y fijaciones originales MB"
+      },
+      {
+        "id": "3.2",
+        "description": "Comprobar que las fijaciones originales se han vuelto a montar (OJO!! con las bridas en latiguillos de frenos)",
+        "category": "3. Tornillería original y fijaciones originales MB"
+      },
+      {
+        "id": "3.3",
+        "description": "Pernos faltantes en anclajes (unas unidades los tienen y otras no).",
+        "category": "3. Tornillería original y fijaciones originales MB"
+      },
+      {
+        "id": "3.4",
+        "description": "Pernos de fijación de chasis torcidos al apretar",
+        "category": "3. Tornillería original y fijaciones originales MB"
+      },
+      {
+        "id": "3.5",
+        "description": "Faltan pernos interiores del gancho de remolque.",
+        "category": "3. Tornillería original y fijaciones originales MB"
+      },
+      {
+        "id": "4.1",
+        "description": "Comprobar existencia de los tacos de goma en los lugares previstos y que no se encuentren dañados, cuarteados, etc.",
+        "category": "4. Rejas de protección"
+      },
+      {
+        "id": "4.2",
+        "description": "Comprobar el cierre de la reja del parabrisas, funcionamiento de los cierres",
+        "category": "4. Rejas de protección"
+      },
+      {
+        "id": "4.3",
+        "description": "Sustituir las anillas de los cables de los pomos de fijación por otras más robustas",
+        "category": "4. Rejas de protección"
+      },
+      {
+        "id": "4.4",
+        "description": "Aplicar poliuretano y retocar con pintura las fijaciones por la parte interior de las puertas de cabina",
+        "category": "4. Rejas de protección"
+      },
+      {
+        "id": "4.5",
+        "description": "Rejillas laterales: abiertas no se pueden atornillar; anillas no quedan fijas y generan ruido.",
+        "category": "4. Rejas de protección"
+      },
+      {
+        "id": "5.1",
+        "description": "Existe interferencia entre las cabezas de los tornillos de los extremos y el ala de las fijaciones del sobrechasis",
+        "category": "5. Interferencia en fijaciones"
+      },
+      {
+        "id": "5.2",
+        "description": "PLÁSTICOS SALPICADEROS:",
+        "category": "5. Interferencia en fijaciones"
+      },
+      {
+        "id": "5.3",
+        "description": "Comprobar apoyo correcto de la tapa donde se monta el intercomunicador, OJO longitud de autotaladrantes",
+        "category": "5. Interferencia en fijaciones"
+      },
+      {
+        "id": "5.4",
+        "description": "Comprobar fijación de la grapa de la luz de mapas y del aireador original",
+        "category": "5. Interferencia en fijaciones"
+      },
+      {
+        "id": "6.1",
+        "description": "Comprobar asiento de filtro de aceite y aireador en depósito de aceite, revisar los aireadores ya que alguno se encontraba roto",
+        "category": "6. Instalación hidráulica"
+      },
+      {
+        "id": "6.2",
+        "description": "Limpiar restos de aceite alrededor de los filtros y comprobar ausencia de filtraciones",
+        "category": "6. Instalación hidráulica"
+      },
+      {
+        "id": "6.3",
+        "description": "Comprobar ajuste de las cintas soporte con el depósito de aceite, existen holguras",
+        "category": "6. Instalación hidráulica"
+      },
+      {
+        "id": "6.4",
+        "description": "Asegurar apriete de la manguera de retorno y funcionamiento de la llave de paso (comprobar que la apertura es total y no colisiona con ningún elemento)",
+        "category": "6. Instalación hidráulica"
+      },
+      {
+        "id": "6.5",
+        "description": "Proteger los latiguillos hidráulicos en las zonas que estén en contacto con soportes metálicos",
+        "category": "6. Instalación hidráulica"
+      },
+      {
+        "id": "6.6",
+        "description": "La instalación hidráulica tiene que seguir el mismo trazado en todos los vehículos",
+        "category": "6. Instalación hidráulica"
+      },
+      {
+        "id": "6.7",
+        "description": "Mejorar fijaciones en estos puntos y en todos los que tengan contacto con metal",
+        "category": "6. Instalación hidráulica"
+      },
+      {
+        "id": "6.8",
+        "description": "Revisar niveles de aceite hidráulico",
+        "category": "6. Instalación hidráulica"
+      },
+      {
+        "id": "6.9",
+        "description": "Comprobar apriete y ausencia de fugas en tornillos de montaje bomba en PTO",
+        "category": "6. Instalación hidráulica"
+      },
+      {
+        "id": "6.10",
+        "description": "Mejorar fijaciones de cañerías en general",
+        "category": "6. Instalación hidráulica"
+      },
+      {
+        "id": "6.11",
+        "description": "Sensores de caja tocan manguera hidráulica (se debe cambiar el ángulo).",
+        "category": "6. Instalación hidráulica"
+      },
+      {
+        "id": "6.12",
+        "description": "Latiguillo de dirección reventado; unidad inmovilizada hasta reemplazo. unidad 76",
+        "category": "6. Instalación hidráulica"
+      },
+      {
+        "id": "7.1",
+        "description": "Montar seguro adicional a la rueda repuesto (cable con candado)",
+        "category": "7. Soporte de rueda"
+      },
+      {
+        "id": "7.2",
+        "description": "Comprobar apriete de tornillo de polea en brazo del soporte de rueda",
+        "category": "7. Soporte de rueda"
+      },
+      {
+        "id": "7.3",
+        "description": "Cortar pasadores de las manivelas de los soportes de rueda",
+        "category": "7. Soporte de rueda"
+      },
+      {
+        "id": "8.1",
+        "description": "Comprobar que las fijaciones twist-locks apoyan correctamente",
+        "category": "8. ROPS"
+      },
+      {
+        "id": "8.2",
+        "description": "Comprobar montaje de los cinturones que no esté al revés",
+        "category": "8. ROPS"
+      },
+      {
+        "id": "8.3",
+        "description": "Cambiar la posición del cierre del cañon en el soporte de arma de los asientos centrales para que sean accesibles",
+        "category": "8. ROPS"
+      },
+      {
+        "id": "9.1",
+        "description": "Comprobar montaje de soporte chuzo en nueva posición y retoque de pintura",
+        "category": "9. Soporte chuzo"
+      },
+      {
+        "id": "10.1",
+        "description": "Comprobar montaje de towbar en nueva posición y retoque de pintura",
+        "category": "10. Soporte towbar"
+      },
+      {
+        "id": "11.1",
+        "description": "Asegurar que se encuentra todo el material de dotación ya que se han sacado y usado diferentes ítems.",
+        "category": "11. Material de dotación"
+      },
+      {
+        "id": "11.2",
+        "description": "Añadir la argolla azul del cabestrante",
+        "category": "11. Material de dotación"
+      },
+      {
+        "id": "12.1",
+        "description": "Revisar que las gomas de las faldillas no se encuentran cuarteadas o deformadas por exceso de apriete",
+        "category": "12. Faldillas"
+      },
+      {
+        "id": "13.1",
+        "description": "Comprobar que los cables de fijación de los pasadores son del mismo modelo en todos los vehículos",
+        "category": "13. Paragolpes trasero"
+      },
+      {
+        "id": "13.2",
+        "description": "Comprobar modificación para abatimiento interior del paragolpes y funcionalidad de los pasadores de bloqueo.",
+        "category": "13. Paragolpes trasero"
+      },
+      {
+        "id": "14.1",
+        "description": "Comprobar asiento completo de las fijaciones de los peldaños",
+        "category": "14. Peldaños traseros"
+      },
+      {
+        "id": "15.1",
+        "description": "Comprobar que todos los tacos de los laterales y de las traseras apoyan al abatirse, en caso necesario calzar o sustituir por taco de longitud adecuada",
+        "category": "15. Soportes tacos laterales y traseras"
+      },
+      {
+        "id": "15.2",
+        "description": "Comprobar colisiones en la tornillería de montaje de los soportes",
+        "category": "15. Soportes tacos laterales y traseras"
+      },
+      {
+        "id": "16.1",
+        "description": "Sustituir los remaches por tornillos y tuercas autoblocantes",
+        "category": "16. Cierres cajones de herramientas"
+      },
+      {
+        "id": "17.1",
+        "description": "Comprobar roscado de argollas",
+        "category": "17. Puntos de izado frontales"
+      },
+      {
+        "id": "18.1",
+        "description": "Revisar que no existan latiguillos plásticos estrangulando cañerías de frenos",
+        "category": "18. Frenos"
+      },
+      {
+        "id": "19.1",
+        "description": "Revisar diversos detalles con pintura faltante",
+        "category": "19. Pintura en general"
+      },
+      {
+        "id": "20.1",
+        "description": "Revisar defectos de soldadura en parte inferior soportes cabestrante y en travesaños bastidor torsion free",
+        "category": "20. Discontinuidades de soldadura"
+      },
+      {
+        "id": "21.1",
+        "description": "Bornes de batería sin apriete correcto.",
+        "category": "21. Baterías"
+      },
+      {
+        "id": "22.1",
+        "description": "Completar requerimiento según anexo",
+        "category": "22. Cadenas"
+      },
+      {
+        "id": "23.1",
+        "description": "Aun cuando esto estaba en los requerimientos, por error mío o mas bien de MB, no se considero. Favor Adolfo revisar opción de adaptador que permita la conexión entre cualquiera de los actualmente equipados en el camión a uno hembra de 7 pines. Si corresponde, favor me envías las cotización. Esto aplica a los 205 camiones.",
+        "category": "23. Conector hembra de 7 pines"
+      },
+      {
+        "id": "24.1",
+        "description": "Ventilador del enfriador de transferencia con enchufe quebrado. este fue retirado del equipo 78 el cual tiene pendiente la instalacion de nuevo ventilador y el soplador del interior de la cabina. Repuesto pendiente MB.",
+        "category": "24. Varios"
+      },
+      {
+        "id": "24.2",
+        "description": "Unidad 78: falta instalar el difusor de aire central de la cabina",
+        "category": "24. Varios"
+      },
+      {
+        "id": "24.3",
+        "description": "Unidad 18: Revisar fuga de dirección, en revisión este genera fuga en el vano motor, no se logró identificar, sin embargo tiene precedente de ser del latiguillo de dirección. WDB96400510860797",
+        "category": "24. Varios"
+      }
+    ]
+  }
+}

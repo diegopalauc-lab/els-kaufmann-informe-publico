@@ -1,0 +1,15 @@
+{
+  "name": "els-kaufmann-informe-publico",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "keep_vars": true,
+  "rules": [
+    { "type": "Text", "globs": ["**/*.html", "**/*.css", "**/*.txt"], "fallthrough": true }
+  ],
+  "d1_databases": [
+    { "binding": "ZETROS_DB", "database_name": "zetros-ctz15-v4", "database_id": "79cc9113-12a7-48fa-8153-fc279cddec9b" },
+    { "binding": "AROCS_DB", "database_name": "arocs-cta60", "database_id": "84783d4c-0deb-4320-abdd-d9bccb623bc2" }
+  ]
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avance ELS–Kaufmann</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap"><h1>Avance ELS–Kaufmann</h1><p>Informe de Zetros y Arocs</p></div></header>
+<main class="wrap">
+<div class="toolbar"><span id="status" role="status">Consultando ambos tableros…</span><button id="refresh" type="button">Actualizar datos</button></div>
+<section id="summary" class="cards" aria-label="Avance por proyecto"></section>
+<section id="reports" hidden aria-labelledby="records-title">
+<h2 id="records-title">Revisiones por VIN</h2>
+<div class="filters">
+<label>Proyecto<select id="project"><option value="">Ambos</option><option value="zetros">Zetros</option><option value="arocs">Arocs</option></select></label>
+<label>VIN<select id="vin"></select></label>
+<label>Vista<select id="view"><option value="comments">Puntos con comentarios</option><option value="reopened">Puntos reabiertos</option><option value="photos">Puntos con fotos de avance</option><option value="no-photo">Solucionados sin foto</option><option value="all">Todas las revisiones</option></select></label>
+<label>Estado<select id="state"><option value="">Todos</option><option value="0">Pendientes</option><option value="1">Solucionados</option></select></label>
+<label>Buscar<input id="search" type="search" placeholder="Punto, responsable o comentario"></label>
+</div>
+<p id="vehicle-progress" hidden></p>
+<p id="results" role="status"></p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Proyecto y VIN</th><th scope="col">Punto</th><th scope="col">Estado y responsable</th><th scope="col">Actividad</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="paging"><button id="previous" type="button">Anterior</button><span id="page-number"></span><button id="next" type="button">Siguiente</button></div>
+</section>
+</main>
+<dialog id="detail"><button id="close-detail" type="button">Cerrar</button><h2 id="detail-title"></h2><p id="detail-meta"></p><ol id="history"></ol></dialog>
+</body>
+</html>
